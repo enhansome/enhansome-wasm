@@ -111,8 +111,8 @@
             "id": 136505169,
             "language": "Go",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T19:10:53Z",
-            "open_issues": 540,
+            "last_commit": "2026-11-28T17:53:58Z",
+            "open_issues": 550,
             "owner": "tinygo-org",
             "repo": "tinygo",
             "stars": 17952,
@@ -156,7 +156,7 @@
             "open_issues": 591,
             "owner": "WebAssembly",
             "repo": "binaryen",
-            "stars": 8689,
+            "stars": 8693,
             "topics": [
               "c-plus-plus",
               "compilers",
@@ -209,7 +209,7 @@
             "open_issues": 42,
             "owner": "mirkosertic",
             "repo": "Bytecoder",
-            "stars": 966,
+            "stars": 965,
             "topics": [
               "bytecode",
               "compiler",
@@ -408,7 +408,7 @@
             "open_issues": 191,
             "owner": "wasmerio",
             "repo": "wasmer",
-            "stars": 21265,
+            "stars": 21262,
             "topics": [
               "emscripten",
               "linux",
@@ -437,10 +437,10 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T00:02:43Z",
-            "open_issues": 872,
+            "open_issues": 873,
             "owner": "bytecodealliance",
             "repo": "wasmtime",
-            "stars": 18904,
+            "stars": 18906,
             "topics": [
               "aot",
               "cranelift",
@@ -471,11 +471,11 @@
             "id": 224908244,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T20:02:53Z",
-            "open_issues": 169,
+            "last_commit": "2026-11-28T11:23:32Z",
+            "open_issues": 177,
             "owner": "WasmEdge",
             "repo": "WasmEdge",
-            "stars": 10871,
+            "stars": 10872,
             "topics": [
               "artificial-intelligence",
               "cloud",
@@ -512,7 +512,7 @@
             "open_issues": 591,
             "owner": "WebAssembly",
             "repo": "binaryen",
-            "stars": 8689,
+            "stars": 8693,
             "topics": [
               "c-plus-plus",
               "compilers",
@@ -539,7 +539,7 @@
             "open_issues": 241,
             "owner": "WebAssembly",
             "repo": "wabt",
-            "stars": 8222,
+            "stars": 8224,
             "topics": [
               "webassembly"
             ]
@@ -562,7 +562,7 @@
             "open_issues": 22,
             "owner": "wasm3",
             "repo": "wasm3",
-            "stars": 8098,
+            "stars": 8100,
             "topics": [
               "containers",
               "cosmopolitan",
@@ -597,7 +597,7 @@
             "open_issues": 658,
             "owner": "wasm-micro-runtime",
             "repo": "wasm-micro-runtime",
-            "stars": 6239,
+            "stars": 6242,
             "topics": [
               "aot",
               "assembly-script",
@@ -633,7 +633,7 @@
             "open_issues": 59,
             "owner": "extism",
             "repo": "extism",
-            "stars": 5845,
+            "stars": 5847,
             "topics": [
               "browser",
               "c",
@@ -1163,7 +1163,7 @@
                 "open_issues": 109,
                 "owner": "yewstack",
                 "repo": "yew",
-                "stars": 32873,
+                "stars": 32872,
                 "topics": [
                   "asmjs",
                   "concurrency",
@@ -1193,11 +1193,11 @@
                 "id": 109291007,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-23T13:12:19Z",
-                "open_issues": 31,
+                "last_commit": "2026-11-28T15:59:36Z",
+                "open_issues": 34,
                 "owner": "perspective-dev",
                 "repo": "perspective",
-                "stars": 11829,
+                "stars": 11855,
                 "topics": [
                   "analytics",
                   "apache-arrow",
@@ -1395,7 +1395,7 @@
                 "open_issues": 177,
                 "owner": "kripken",
                 "repo": "ammo.js",
-                "stars": 4614,
+                "stars": 4616,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:28:37.066Z"
@@ -1672,11 +1672,11 @@
                 "id": 132453438,
                 "language": "C#",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T20:06:46Z",
-                "open_issues": 2447,
+                "last_commit": "2026-11-28T13:22:48Z",
+                "open_issues": 2485,
                 "owner": "unoplatform",
                 "repo": "uno",
-                "stars": 10140,
+                "stars": 10139,
                 "topics": [
                   "android",
                   "c-sharp",
@@ -2191,10 +2191,10 @@
                 "language": "Go",
                 "license": "BSD-3-Clause",
                 "last_commit": "2026-11-27T18:16:26Z",
-                "open_issues": 9966,
+                "open_issues": 9952,
                 "owner": "golang",
                 "repo": "go",
-                "stars": 139835,
+                "stars": 139839,
                 "topics": [
                   "go",
                   "golang",
@@ -2336,7 +2336,7 @@
                 "open_issues": 21,
                 "owner": "ceifa",
                 "repo": "wasmoon",
-                "stars": 714,
+                "stars": 715,
                 "topics": [
                   "fengari",
                   "javascript",
@@ -2387,8 +2387,8 @@
                 "id": 353391319,
                 "language": "OCaml",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T19:59:09Z",
-                "open_issues": 29,
+                "last_commit": "2026-11-27T22:17:55Z",
+                "open_issues": 28,
                 "owner": "remixlabs",
                 "repo": "wasicaml",
                 "stars": 132,
@@ -2436,11 +2436,11 @@
                 "id": 122663163,
                 "language": "Python",
                 "license": "MPL-2.0",
-                "last_commit": "2026-11-27T15:04:28Z",
-                "open_issues": 405,
+                "last_commit": "2026-11-28T11:34:58Z",
+                "open_issues": 408,
                 "owner": "pyodide",
                 "repo": "pyodide",
-                "stars": 14957,
+                "stars": 14958,
                 "topics": [
                   "emscripten",
                   "pyodide",
@@ -2491,11 +2491,11 @@
                 "id": 21938243,
                 "language": "Rust",
                 "license": "CC0-1.0",
-                "last_commit": "2026-11-26T23:27:14Z",
-                "open_issues": 8,
+                "last_commit": "2026-11-28T08:55:42Z",
+                "open_issues": 11,
                 "owner": "rust-unofficial",
                 "repo": "awesome-rust",
-                "stars": 60872,
+                "stars": 60886,
                 "topics": [
                   "awesome",
                   "rust"
@@ -2515,11 +2515,11 @@
                 "id": 183483988,
                 "language": "Rust",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T14:32:47Z",
-                "open_issues": 5820,
+                "last_commit": "2026-11-28T16:34:27Z",
+                "open_issues": 5817,
                 "owner": "ruffle-rs",
                 "repo": "ruffle",
-                "stars": 18967,
+                "stars": 18981,
                 "topics": [
                   "emulator",
                   "flash",
@@ -2543,11 +2543,11 @@
                 "id": 118469706,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-24T18:59:20Z",
+                "last_commit": "2026-11-28T17:37:32Z",
                 "open_issues": 41,
                 "owner": "wasmi-labs",
                 "repo": "wasmi",
-                "stars": 2350,
+                "stars": 2353,
                 "topics": [
                   "cross-platform",
                   "edge-computing",
@@ -2802,7 +2802,7 @@
                 "open_issues": 241,
                 "owner": "WebAssembly",
                 "repo": "wabt",
-                "stars": 8222,
+                "stars": 8224,
                 "topics": [
                   "webassembly"
                 ]
@@ -2894,11 +2894,11 @@
             "id": 136780445,
             "language": "Rust",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-26T14:21:24Z",
+            "last_commit": "2026-11-28T15:30:55Z",
             "open_issues": 2,
             "owner": "kitao",
             "repo": "pyxel",
-            "stars": 18677,
+            "stars": 18678,
             "topics": [
               "game",
               "game-development",
@@ -3311,7 +3311,7 @@
             "open_issues": 108,
             "owner": "WebAssembly",
             "repo": "spec",
-            "stars": 3479,
+            "stars": 3481,
             "topics": [
               "specification"
             ]
@@ -3419,7 +3419,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T20:08:09.195Z",
+    "last_updated": "2026-11-28T19:03:06.104Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 Curated list of awesome things regarding the WebAssembly (wasm) ecosystem.",
@@ -3431,7 +3431,7 @@
       "open_issues": 164,
       "owner": "mbasso",
       "repo": "awesome-wasm",
-      "stars": 9692,
+      "stars": 9694,
       "topics": [
         "awesome",
         "awesome-list",
